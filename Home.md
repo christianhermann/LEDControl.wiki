@@ -22,9 +22,9 @@ arduino-cli core install arduino:avr@1.8.3 --config-file arduino-cli.yaml
 ![2024-06-24 17_37_41-MATLAB R2024a - academic use](https://github.com/christianhermann/LEDControl/assets/89738195/609f6cc9-a860-4a55-aa30-59c0bea7d36b)
 * Close Matlab and try to connect again.
 ## Settings
-* If for any reasons the pin layout of the arduino unit changes the pin options menu can be used to change the pins used for controlling the LEDs.
+* If for any reasons the pin layout of the arduino unit changes the pin options menu can be used to change the pins used for controlling the LEDs.     
 ![2024-06-03 10_21_14-LEDControl_PinOptions](https://github.com/christianhermann/LEDControl/assets/89738195/242ed82a-041c-4e11-89cc-e779f4f3fded)
 
 * The displayed LEDs and their data can be changed through the LED_list.csv setting data, which is located under:       
-C:\Users\Public\Documents\LEDControl     
+C:\Users\Public\Documents\LEDControl         
 ![2024-06-03 10_22_01-LEDControl](https://github.com/christianhermann/LEDControl/assets/89738195/c0f5b425-e9e3-45cb-82b5-e849f541d1be)

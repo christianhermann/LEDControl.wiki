@@ -1,5 +1,5 @@
 ## Installation
-Install through LEDControl Setup.exe. About 400 MB harddrive space is needed. Matlab Runtime 2024 or Matlab R2024 is requiered.    
+Install through LEDControl Setup.exe. About 400 MB harddrive space is needed. Matlab Runtime 2024 or Matlab R2024 is required.    
 After finishing the installation a console should pop, which installs the all necessary tools for the arduino CLI.      
 If the installation was succesfull a directory named ArduinoCLI exists under the drive C. If not you need to setup the Arduioni CLI urself:
 

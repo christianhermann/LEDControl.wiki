@@ -1,5 +1,15 @@
 ## Installation
+Install through LEDControl Setup.exe. After finishing the installation a console should pop, which installs the all necessary tools for the arduino CLI.      
+If the installation was succesfull a directory named ArduinoCLI exists under the drive C. If not you need to setup the Arduioni CLI urself:
 
+1. Download Arduino CLI 0.33.0 as mentioned in the above page and extract to 'C:\ArduinoCLI' 
+2. Open command terminal from the above location and execute following commands:
+
+>arduino-cli config init --overwrite --dest-file arduino-cli.yaml       
+arduino-cli config set directories.data data --config-file arduino-cli.yaml      
+arduino-cli config set directories.user user --config-file arduino-cli.yaml      
+arduino-cli config set directories.downloads downloads --config-file arduino-cli.yaml     
+arduino-cli core install arduino:avr@1.8.3 --config-file arduino-cli.yaml      
 ## Manual
 ![2024-06-03 10_20_05-LEDControl](https://github.com/christianhermann/LEDControl/assets/89738195/6a3804eb-14c3-4b87-85df-755832564c9d)
 ![2024-06-26 12_00_52-Configure Ardui
